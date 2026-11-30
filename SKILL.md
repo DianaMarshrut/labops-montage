@@ -100,9 +100,13 @@ python3 scripts/graphics.py sheet frame.jpg graphics.png      # 7 animated graph
 python3 scripts/effects.py demo <project>/work/clean.mp4 effects.mp4   # the same effects moving, numbered
 ```
 To the user say "how the frame is arranged" (not "layout"), and explain "glitch" (colour noise like a broken TV).
-Sounds: play `assets/sfx/*.wav` (click, tick, pop, blip, whoosh, swipe, riser, hit, ding) or generate more
-with `scripts/sounds_ai.py` (ElevenLabs, ask first: it spends credits). Save the picks in `project.json`;
-next time the user can say "captions 3, accent 1".
+Sounds: play `assets/sfx/*.wav` — original pack (click, tick, pop, blip, whoosh, swipe, riser,
+hit, ding) plus button-sounds (MIT, Josh Comeau): tap-click-crisp, tap-click-std, tap-kbd-hard,
+tap-controller, tap-mech, mouse-click, toggle-on, toggle-off, guitar-toggle-on, guitar-toggle-off,
+lock-click, snap-latch, pop-snap, flip-snap. These peak -15 to -1.7 dB; snap-latch and
+guitar-toggle-* need ~6-10 dB extra reduction (use gain: -16 to -20 in sfx.json).
+Or generate more with `scripts/sounds_ai.py` (ElevenLabs, ask first: it spends credits).
+Save the picks in `project.json`; next time the user can say "captions 3, accent 1".
 
 **Step 5. Build.**
 ```
